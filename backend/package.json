@@ -4,9 +4,9 @@
   "description": "Sprint Board - Trello-like Task Management API",
   "main": "dist/server.js",
   "scripts": {
-    "build": "tsc",
-    "start": "node dist/server.js",
-    "dev": "ts-node src/server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
+    "dev": "node init && ts-node src/server.ts",
     "seed": "ts-node src/scripts/seedAdmin.ts"
   },
   "dependencies": {
